@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THREE.js 2. Derece Bezier Eğrisi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="scene-container"></div>
+
+    <div id="ui-panel">
+        <h3>Kontrol Noktaları (P0, P1, P2)</h3>
+        
+        <div class="point-group">
+            <strong>P0:</strong>
+            <div class="coords"> 
+                <label>X: <input type="number" id="p0x" value="-5"></label>
+                <label>Y: <input type="number" id="p0y" value="0"></label>
+                <label>Z: <input type="number" id="p0z" value="0"></label>
+            </div>
+        </div>
+        
+        <div class="point-group">
+            <strong>P1:</strong>
+            <div class="coords">
+                <label>X: <input type="number" id="p1x" value="0"></label>
+                <label>Y: <input type="number" id="p1y" value="5"></label>
+                <label>Z: <input type="number" id="p1z" value="0"></label>
+            </div>
+        </div>
+        
+        <div class="point-group">
+            <strong>P2:</strong>
+            <div class="coords">
+                <label>X: <input type="number" id="p2x" value="5"></label>
+                <label>Y: <input type="number" id="p2y" value="0"></label>
+                <label>Z: <input type="number" id="p2z" value="0"></label>
+            </div>
+        </div>
+        
+        <button id="updateButton">Eğriyi Çiz / Güncelle</button>
+    </div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+
+</body>
+</html>

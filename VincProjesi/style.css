@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    overflow: hidden; /* Kaydırma çubuklarını gizle */
+}
+
+#c {
+    width: 100vw; /* Tüm ekran genişliği */
+    height: 100vh; /* Tüm ekran yüksekliği */
+    display: block;
+}

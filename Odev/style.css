@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+#scene-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/* GÜNCELLEME: Panel hizalaması için Flexbox eklendi */
+#ui-panel {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    z-index: 2;
+    width: 320px; /* Paneli sığması için biraz genişlettim */
+    display: flex; /* Flexbox'ı etkinleştir */
+    flex-direction: column; /* Öğeleri dikeyde (alt alta) sırala */
+    gap: 15px; /* Her grup arasına 15px boşluk koy */
+}
+
+h3 {
+    margin-top: 0;
+    margin-bottom: 5px; 
+    text-align: center; /* Başlığı ortala */
+}
+
+/* GÜNCELLEME: .point-group için Flexbox hizalaması */
+.point-group {
+    display: flex; /* P0:, P1:, P2: etiketlerini koordinatlarla yan yana getir */
+    align-items: center; /* Dikeyde ortala */
+    gap: 10px; /* Aralarına boşluk koy */
+    /* 'margin-bottom: 10px;' kaldırıldı, yerini 'gap' aldı */
+}
+
+.point-group strong {
+    flex-shrink: 0; /* 'P0:' etiketinin küçülmesini engelle */
+    width: 35px; /* Sabit genişlik ver */
+    text-align: right; /* Sağa yasla (daha düzgün görünür) */
+    /* 'display: inline-block;' kaldırıldı */
+}
+
+/* YENİ: Koordinatları (X, Y, Z) tutan div için stil */
+.coords {
+    display: flex; /* X, Y, Z'yi yan yana getir */
+    gap: 8px; /* Aralarına boşluk koy */
+    flex-grow: 1; /* Kalan boşluğu doldur */
+    justify-content: space-between; /* Eşit aralıklarla dağıt */
+}
+
+/* GÜNCELLEME: Input ve Label stilleri */
+input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+    /* 'margin-left: 5px;' kaldırıldı */
+}
+
+label {
+    display: flex; /* Etiketi (X:) ve input'u hizala */
+    align-items: center; /* Dikeyde ortala */
+    white-space: nowrap; /* 'X:' yazısının alta kaymasını engelle */
+    /* 'display: inline-block;' ve 'margin-right: 5px;' kaldırıldı */
+}
+
+/* Buton (Küçük ayar) */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 5px; /* Üst boşluğu azalttık, 'gap' zaten var */
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
